@@ -31,7 +31,6 @@ An Online Voting Platform To Conduct Authentic, Secure Elections For Any Organiz
 #### Application Screenshots
 
 ![WhatsApp Image 2023-01-16 at 23 04 47](https://user-images.githubusercontent.com/63570499/212737548-771867f8-6f7b-4399-838b-55dbbc44c6c4.jpg)
-![WhatsApp Image 2023-01-16 at 23 04 47](https://user-images.githubusercontent.com/63570499/212737734-7de43de9-3302-434f-beef-e60a933812e3.jpg)
 ![WhatsApp Image 2023-01-16 at 23 04 47](https://user-images.githubusercontent.com/63570499/212737761-c865c138-ee36-4ad9-824f-52f8ed370d16.jpg)
 ![WhatsApp Image 2023-01-16 at 23 04 47](https://user-images.githubusercontent.com/63570499/212737803-4cdaf025-4b15-41b0-8f74-2a87a0d28a97.jpg)
 ![WhatsApp Image 2023-01-16 at 23 04 47](https://user-images.githubusercontent.com/63570499/212737845-db7b5b61-bbc6-44cd-88b6-bb0461648882.jpg)
